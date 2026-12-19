@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+<meta charset="utf-8">
+<title>Dice Roller Probability Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+<h1>Dice Probability Simulator</h1>
+<section class="control-panel">
+<div class="field">
+<label for="dice-count">Number of dice</label>
+<select id="dice-count">
+<option value="1">1</option>
+<option value="2" selected>2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+</select>
+</div>
+<div class="field">
+<label for="die-sides">Die sides</label>
+<select id="die-sides">
+<option value="4">4</option>
+<option value="6" selected>6</option>
+<option value="8">8</option>
+<option value="10">10</option>
+<option value="12">12</option>
+<option value="20">20</option>
+</select>
+</div>
+<div class="field">
+<label for="sim-count">Simulations</label>
+<select id="sim-count">
+<option value="100">100</option>
+<option value="1000" selected>1000</option>
+<option value="5000">5000</option>
+<option value="10000">10000</option>
+</select>
+</div>
+<button id="roll-btn" type="button">Run Simulation</button>
+</section>
+<section class="results-section">
+<div class="summary-box">
+<h2>Summary Statistics</h2>
+<p>Total Rolls: <span id="stat-total" class="mono">0</span></p>
+<p>Mean Sum: <span id="stat-mean" class="mono">0.00</span></p>
+</div>
+<div class="chart-container">
+<h2>Outcome Distribution</h2>
+<div id="chart" class="chart"></div>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
